@@ -6,3 +6,4 @@
 
 - clang + MSVC stl + xmake + vcpkg
 - 底层基于SFML开发
+- 项目采用C++23标准
