@@ -105,3 +105,15 @@ cd vcpkg
 - 来到这个地址：https://www.sfml-dev.org/download/sfml/3.0.0/
 - 找到64-bit的Visual C++ 17 (2022)，然后选择Download
 - 解压到你喜欢的位置
+
+## 运行项目
+
+- 在根目录找到`xmake.lua`，修改`msvc_path`和`sfml_path`以确保路径正确
+- 执行命令
+```
+xmake f -m debug    // 这行是切换为debug模式
+xmake f -m release  // 这行是切换为release模式
+xmake build
+xmake run
+```
+- 正确情况应该会正常运行程序
