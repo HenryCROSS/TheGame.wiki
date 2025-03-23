@@ -108,7 +108,7 @@ cd vcpkg
 
 ## 运行项目
 
-- 在根目录找到`xmake.lua`，修改`msvc_path`和`sfml_path`以确保路径正确
+- 在工作目录找到`xmake.lua`，修改`msvc_path`和`sfml_path`以确保路径正确
 - 执行命令
 ```
 xmake f -m debug    // 这行是切换为debug模式
